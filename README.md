@@ -59,3 +59,14 @@ Streamlit Cloud：
 scopus_api_key = "在這裡貼您的 Scopus Key"
 serpapi_key = "在這裡貼您的 SerpAPI Key"
 ```
+
+## 作者與著作權
+
+主要開發者：**盧信廷（Lu Bob，GitHub [@luboblu](https://github.com/luboblu)）**
+共同貢獻者：[@huangboring](https://github.com/huangboring)、[@Wenzechen](https://github.com/Wenzechen)
+
+© 2025–2026 盧信廷 Lu Bob 及上列共同貢獻者. All rights reserved.
+
+本專案之程式碼、系統設計與文件，著作權及其他智慧財產權由主要開發者與共同貢獻者依各自之貢獻享有，受中華民國著作權法及相關法律保護。未經權利人書面同意，不得重製、改作、散布、公開傳輸或作商業使用。詳見 [LICENSE](LICENSE)。
+
+本專案引用之第三方資料、套件與素材，權利屬原權利人所有，依其授權條款使用。
