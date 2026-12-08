@@ -62,7 +62,7 @@ serpapi_key = "在這裡貼您的 SerpAPI Key"
 
 ## 作者與著作權
 
-主要開發者：**盧信廷（Lu Bob，GitHub [@luboblu](https://github.com/luboblu)）**
+主要開發者：**盧信廷（Lu Bob，GitHub [@luboblu](https://github.com/luboblu)）**<br>
 共同貢獻者：[@huangboring](https://github.com/huangboring)、[@Wenzechen](https://github.com/Wenzechen)
 
 © 2025–2026 盧信廷 Lu Bob 及上列共同貢獻者. All rights reserved.
